@@ -2,5 +2,5 @@ Welcome to the DisplayMagician wiki! This is where you will (eventually) find do
 
 Thank you so much for visiting!
 
-Start Program Examples: A Library of useful start program configurations for commonly used 'helper' programs.
+[Start Program Examples](Start-Program-Examples): A Library of useful start program configurations for commonly used 'helper' programs.
 
