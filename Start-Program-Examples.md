@@ -5,7 +5,7 @@ This page lists some useful start program configurations for various useful prog
 ## Crew Chief
 * **Start this program:** C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe
 * **Pass arguments to program:** Checked
-* **Arguments:** -game AC -skipupdates
+* **Arguments:** -game ASSETTO_64BIT -skipupdates
 * **Don't start if program already running:** Checked
 * **Close started program when you finish playing Game:** Empty
 
