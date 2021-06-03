@@ -7,14 +7,14 @@ This page lists some useful start program configurations for various useful prog
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game ASSETTO_64BIT -skipupdates` (Can also use `-game ASSETTO_32BIT -skipupdates` if you want to use the 32-bit version of the game)
 * **Don't start if program already running:** Empty
-* **Close started program when finished (unless already running):** Empty
+* **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
 * **Start this program:** `C:\Program Files(x86)\SimHub\SimHubWPF.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame AssettoCorsa`
 * **Don't start if program already running:** Empty
-* **Close started program when finished (unless already running):** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
 
 # Assetto Corsa Competizione
 
@@ -23,14 +23,66 @@ This page lists some useful start program configurations for various useful prog
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game ACC -skipupdates`
 * **Don't start if program already running:** Empty
-* **Close started program when finished (unless already running):** Empty
+* **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
 * **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame AssettoCorsaCompetizione`
 * **Don't start if program already running:** Empty
-* **Close started program when finished (unless already running):** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
+# Dirt Rally 2.0
+
+## SimHub
+* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Pass arguments to program:** Checked
+* **Arguments:** `-switchgame CodemastersDirtRally2`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
+# Dirt Showdown
+
+## SimHub
+* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Pass arguments to program:** Checked
+* **Arguments:** `-switchgame CodemastersDirtShowdown`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
+# Euro Truck Simulator 2
+
+## SimHub
+* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Pass arguments to program:** Checked
+* **Arguments:** `-switchgame EuroTruckSimulator2`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
+# F1 2019
+
+## Crew Chief
+* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Pass arguments to program:** Checked
+* **Arguments:** `-game F1_2019 -skipupdates`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
+
+## SimHub
+* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Pass arguments to program:** Checked
+* **Arguments:** `-switchgame F12019`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
+# GRID 2
+
+## SimHub
+* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Pass arguments to program:** Checked
+* **Arguments:** `-switchgame CodemastersGRID2`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
 
 # Project Cars 2
 
@@ -39,12 +91,43 @@ This page lists some useful start program configurations for various useful prog
 * **Pass arguments to program:** Empty
 * **Arguments:** `-game PCARS2 -skipupdates` (Can also use `-game PCARS2_NETWORK -skipupdates` if you want to use the Pcars2 network telemetery rather than monitoring memory)
 * **Don't start if program already running:** Empty
-* **Close started program when finished (unless already running):** Empty
+* **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
 * **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Empty
 * **Arguments:** `-switchgame PCars2`
 * **Don't start if program already running:** Empty
-* **Close started program when finished (unless already running):** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
 
+# rFactor 2
+
+## Crew Chief
+* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Pass arguments to program:** Empty
+* **Arguments:** `-game RF2 -skipupdates` (Can also use `-game PCARS2_NETWORK -skipupdates` if you want to use the Pcars2 network telemetery rather than monitoring memory)
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
+
+## SimHub
+* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Pass arguments to program:** Empty
+* **Arguments:** `-switchgame rFactor2`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
+# Richard Burns Rally
+
+## Crew Chief
+* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Pass arguments to program:** Empty
+* **Arguments:** `-game RBR -skipupdates` (Can also use `-game PCARS2_NETWORK -skipupdates` if you want to use the Pcars2 network telemetery rather than monitoring memory)
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
+
+## SimHub
+* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Pass arguments to program:** Empty
+* **Arguments:** `-switchgame RBR`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
