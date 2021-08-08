@@ -1,1 +1,11 @@
 This page will list all the main games and applications and how to start them successfully. It will be the consolidated list of settings that people have found to work successfully.
+
+# Assetto Corsa Competizione
+
+## If installed via Steam
+* **Selected Game:** Assetto Corsa Competizione
+* **Pass arguments to Game:** 
+* **Arguments:** 
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** Choose 'AC2-Win64-Shipping.exe' within the steampapps library folder
