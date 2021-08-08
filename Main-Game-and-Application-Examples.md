@@ -1,0 +1,1 @@
+This page will list all the main games and applications and how to start them successfully. It will be the consolidated list of settings that people have found to work successfully.
