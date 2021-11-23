@@ -1,5 +1,9 @@
 This page lists some useful start program configurations for various useful programs that people typically start up before they start their main game. I thought it could be useful to build up a little library of useful configurations in one place so you don't need to hunt around the internet looking for them!
 
+***
+IMPORTANT - DisplayMagician can not run Start Programs that require administrative privileges to run. If you need to click "Yes" in the User Account Control window when you run the Start Program yourself, then DisplayMagician **won't** be able to run it.
+***
+
 # Assetto Corsa
 
 ## Crew Chief
