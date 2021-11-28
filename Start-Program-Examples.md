@@ -7,14 +7,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Assetto Corsa
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game ASSETTO_64BIT -skipupdates` (Can also use `-game ASSETTO_32BIT -skipupdates` if you want to use the 32-bit version of the game, or `-game ASSETTO_64BIT_RALLY -skipupdates` if you want to use the 64-bit rally pace notes in the game)
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** `C:\Program Files(x86)\SimHub\SimHubWPF.exe`
+* **Start this program:** `C:\Program Files (x86)\SimHub\SimHubWPF.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame AssettoCorsa`
 * **Don't start if program already running:** Empty
@@ -23,14 +23,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Assetto Corsa Competizione
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game ACC -skipupdates`
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame AssettoCorsaCompetizione`
 * **Don't start if program already running:** Empty
@@ -39,14 +39,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Automobilista 2
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game AMS2 -skipupdates` (Can also use `-game AMS2_NETWORK -skipupdates` if you want to use network communication rather than shared memory)
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame Automobilista2`
 * **Don't start if program already running:** Empty
@@ -55,7 +55,7 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Beam.NG
 
 ## SimHub
-* **Start this program:** `C:\Program Files(x86)\SimHub\SimHubWPF.exe`
+* **Start this program:** `C:\Program Files (x86)\SimHub\SimHubWPF.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame BeamNg`
 * **Don't start if program already running:** Empty
@@ -64,7 +64,7 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Dirt Rally 2.0
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame CodemastersDirtRally2`
 * **Don't start if program already running:** Empty
@@ -73,7 +73,7 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Dirt Showdown
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame CodemastersDirtShowdown`
 * **Don't start if program already running:** Empty
@@ -82,7 +82,7 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Euro Truck Simulator 2
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame EuroTruckSimulator2`
 * **Don't start if program already running:** Empty
@@ -91,14 +91,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # F1 2019
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game F1_2019 -skipupdates`
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame F12019`
 * **Don't start if program already running:** Empty
@@ -107,14 +107,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # F1 2020
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game F1_2020 -skipupdates`
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame F12020`
 * **Don't start if program already running:** Empty
@@ -123,14 +123,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # F1 2021
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game F1_2021 -skipupdates`
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame F12021`
 * **Don't start if program already running:** Empty
@@ -139,7 +139,7 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Forza Horizon 4
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Empty
 * **Arguments:** `-switchgame FH4`
 * **Don't start if program already running:** Empty
@@ -148,7 +148,7 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # GRID 2
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame CodemastersGRID2`
 * **Don't start if program already running:** Empty
@@ -157,14 +157,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # iRacing
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game IRACING -skipupdates`
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** `C:\Program Files(x86)\SimHub\SimHubWPF.exe`
+* **Start this program:** `C:\Program Files (x86)\SimHub\SimHubWPF.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame IRacing`
 * **Don't start if program already running:** Empty
@@ -173,7 +173,7 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # KartKraft
 
 ## SimHub
-* **Start this program:** `C:\Program Files(x86)\SimHub\SimHubWPF.exe`
+* **Start this program:** `C:\Program Files (x86)\SimHub\SimHubWPF.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame KartKraft`
 * **Don't start if program already running:** Empty
@@ -182,7 +182,7 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Nascar Heat 5
 
 ## SimHub
-* **Start this program:** `C:\Program Files(x86)\SimHub\SimHubWPF.exe`
+* **Start this program:** `C:\Program Files (x86)\SimHub\SimHubWPF.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame NASCARHeat4` (Use the NASCAR Heat 4 settings and they will work)
 * **Don't start if program already running:** Empty
@@ -191,14 +191,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Project Cars 2
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Empty
 * **Arguments:** `-game PCARS2 -skipupdates` (Can also use `-game PCARS2_NETWORK -skipupdates` if you want to use the Pcars2 network telemetery rather than monitoring memory)
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Empty
 * **Arguments:** `-switchgame PCars2`
 * **Don't start if program already running:** Empty
@@ -207,14 +207,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # RaceRoom Racing Experience
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Checked
 * **Arguments:** `-game RACE_ROOM -skipupdates`
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
 * **Arguments:** `-switchgame RRRE`
 * **Don't start if program already running:** Empty
@@ -224,14 +224,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # rFactor 2
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Empty
 * **Arguments:** `-game RF2 -skipupdates`
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Empty
 * **Arguments:** `-switchgame rFactor2`
 * **Don't start if program already running:** Empty
@@ -240,14 +240,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 # Richard Burns Rally
 
 ## Crew Chief
-* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Start this program:** `C:\Program Files (x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Empty
 * **Arguments:** `-game RBR -skipupdates`
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
 ## SimHub
-* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Empty
 * **Arguments:** `-switchgame RBR`
 * **Don't start if program already running:** Empty
