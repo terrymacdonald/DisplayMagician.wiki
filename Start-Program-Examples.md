@@ -52,6 +52,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
 
+# Beam.NG
+
+## SimHub
+* **Start this program:** `C:\Program Files(x86)\SimHub\SimHubWPF.exe`
+* **Pass arguments to program:** Checked
+* **Arguments:** `-switchgame BeamNg`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
 
 # Dirt Rally 2.0
 
