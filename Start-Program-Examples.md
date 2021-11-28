@@ -128,6 +128,15 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
 
+# Forza Horizon 4
+
+## SimHub
+* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Pass arguments to program:** Empty
+* **Arguments:** `-switchgame FH4`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
 # GRID 2
 
 ## SimHub
@@ -153,6 +162,23 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
 
+# KartKraft
+
+## SimHub
+* **Start this program:** `C:\Program Files(x86)\SimHub\SimHubWPF.exe`
+* **Pass arguments to program:** Checked
+* **Arguments:** `-switchgame KartKraft`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
+# Nascar Heat 5
+
+## SimHub
+* **Start this program:** `C:\Program Files(x86)\SimHub\SimHubWPF.exe`
+* **Pass arguments to program:** Checked
+* **Arguments:** `-switchgame NASCARHeat4` (Use the NASCAR Heat 4 settings and they will work)
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
 
 # Project Cars 2
 
