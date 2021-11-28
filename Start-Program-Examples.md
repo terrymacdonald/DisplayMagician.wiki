@@ -9,7 +9,7 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 ## Crew Chief
 * **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
 * **Pass arguments to program:** Checked
-* **Arguments:** `-game ASSETTO_64BIT -skipupdates` (Can also use `-game ASSETTO_32BIT -skipupdates` if you want to use the 32-bit version of the game)
+* **Arguments:** `-game ASSETTO_64BIT -skipupdates` (Can also use `-game ASSETTO_32BIT -skipupdates` if you want to use the 32-bit version of the game, or `-game ASSETTO_64BIT_RALLY -skipupdates` if you want to use the 64-bit rally pace notes in the game)
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
 
@@ -103,6 +103,23 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 * **Arguments:** `-switchgame PCars2`
 * **Don't start if program already running:** Empty
 * **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
+# RaceRoom Racing Experience
+
+## Crew Chief
+* **Start this program:** `C:\Program Files(x86)\Britton IT Ltd\CrewChiefV4\CrewChiefV4.exe`
+* **Pass arguments to program:** Checked
+* **Arguments:** `-game RACE_ROOM -skipupdates`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If CrewChief is started with your PC then leave this Empty)
+
+## SimHub
+* **Start this program:** C:\Program Files(x86)\SimHub\SimHubWPF.exe
+* **Pass arguments to program:** Checked
+* **Arguments:** `-switchgame RRRE`
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked (If SimHub is started with your PC then leave this Empty)
+
 
 # rFactor 2
 
