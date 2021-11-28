@@ -81,6 +81,14 @@ IMPORTANT - DisplayMagician can not run Start Programs that require administrati
 
 # Euro Truck Simulator 2
 
+## ETS Local Radio
+(https://github.com/Koenvh1/ets2-local-radio/releases)
+* **Start this program:** C:\Program Files (x86)\Local Radio\ETS2 Local Radio server.exe
+* **Pass arguments to program:** Empty
+* **Arguments:** Empty
+* **Don't start if program already running:** Empty
+* **Close started program when finished (unless already running):** Checked
+
 ## SimHub
 * **Start this program:** C:\Program Files (x86)\SimHub\SimHubWPF.exe
 * **Pass arguments to program:** Checked
