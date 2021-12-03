@@ -1,3 +1,12 @@
+## DisplayMagician won't work on Windows 11
+
+Windows 11 has made some small changes to the display configuration returned from the Windows Display API, but those changes are enough to stop DisplayMagician from working. 
+
+Unfortunately, if you have a Display Profile that you created in Windows 10, it will NOT work with Windows 11. **You will need to delete any Windows 10 Display Profiles, and you will need to recreate them on Windows 11**. These new Windows 11 Display Profiles will work.
+
+If you have any Game Shortcuts that used the Windows 10 Display Profiles then you will need to edit each of them, and select one of the new Windows 11 Display Profiles as the one used by that Game Shortcut.
+
+
 ## Arrgh! DisplayMagician doesn't wait for my game to load!
 
 This error is generally due to the way the game loads. DisplayMagician attempts to figure out what game processes have been loaded, but some games are pretty darn sneaky in how they load up. DisplayMagician's process monitoring sometimes gets confused, and monitors the incorrect process. An example of that is Assetto Corsa Competitionz
