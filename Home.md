@@ -6,4 +6,4 @@ Thank you so much for visiting!
 - [Initial DisplayMagician Setup](Initial-DisplayMagician-Setup): How to setup DisplayMagician when you first install it.
 - [Main Game and Application Examples](Main-Game-and-Application-Examples): A Library of useful main game and application settings for commonly played games.
 - [Start Program Examples](Start-Program-Examples): A Library of useful start program configurations for commonly used 'helper' programs like SimHub.
-
+- [Troubleshooting DisplayMagician](Troubleshooting-DisplayMagician): How to fix common DisplayMagician errors.
