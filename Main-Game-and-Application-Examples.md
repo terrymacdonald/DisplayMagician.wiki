@@ -14,6 +14,7 @@ But have no fear! This is exactly what the 'Monitor different executable' option
 # Assetto Corsa Competizione
 
 ## If installed via Steam
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
 * **Selected Game:** Assetto Corsa Competizione
 * **Pass arguments to Game:** Unselected
 * **Arguments:** None
@@ -24,6 +25,7 @@ But have no fear! This is exactly what the 'Monitor different executable' option
 # GRID 2
 
 ## If installed via Steam
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
 * **Selected Game:** Grid 2
 * **Pass arguments to Game:** Unselected
 * **Arguments:** None
