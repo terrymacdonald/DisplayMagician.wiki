@@ -1,5 +1,7 @@
 DisplayMagician is designed to help make your game playing life much easier than it currently is. With DisplayMagician, you set up your game shortcuts once, and then you never have to configure them again. They just work. Game playing becomes as easy as clicking on a desktop shortcut.
 
+If you're having some issues with DisplayMagician, have a look at the [Troubleshooting DisplayMagician](Troubleshooting-DisplayMagician) page to see if something there will help.
+
 ### Create your Display Profiles
 DisplayMagician is able to record your display settings, and reuse them at a later date. All you need to do is to use 'NVIDIA Control Panel', 'AMD Radeon Adrenaline', or 'Windows Display Settings' to set up a display layout that you want to use at a later date, and then you save that display layout within DisplayMagician as a Display Profile. 
 
