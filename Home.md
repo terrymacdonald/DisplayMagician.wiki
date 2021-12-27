@@ -1,5 +1,7 @@
 Welcome to the DisplayMagician wiki! This is where you will (eventually) find documentation, tips and tricks, and helpful suggestions to let you make the most of DisplayMagician. 
 
+If you're a new DisplayMagician user, then please head to the [Initial DisplayMagician Setup](Initial-DisplayMagician-Setup) page to learn how to set up DisplayMagician.
+
 Thank you so much for visiting!
 
 ## TABLE OF CONTENTS
