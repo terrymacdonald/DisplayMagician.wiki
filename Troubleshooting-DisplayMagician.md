@@ -1,3 +1,7 @@
+## I can't set up DisplayMagician
+
+If you've just installed DisplayMagician and you're not sure how to use it, have a look at the [Initial DisplayMagician Setup](Initial-DisplayMagician-Setup) page. It will guide you through setting up DisplayMagician properly.
+
 ## DisplayMagician won't work on Windows 11
 
 Windows 11 has made some small changes to the display configuration returned from the Windows Display API, but those changes are enough to stop DisplayMagician from working. 
