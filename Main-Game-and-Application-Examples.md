@@ -20,7 +20,18 @@ But have no fear! This is exactly what the 'Monitor different executable' option
 * **Arguments:** None
 * **Game Priority:** Normal
 * **Max wait (secs):** 20
-* **Monitor different executable:** Choose 'AC2-Win64-Shipping.exe' within the steamapps\common\Assetto Corsa Competizione\AC2\Binaries\Win64\AC2-Win64-Shipping.exe library folder
+* **Monitor different executable:** Choose 'AC2-Win64-Shipping.exe' within the steamapps\common\Assetto Corsa Competizione\AC2\Binaries\Win64 library folder
+
+# Automobilista 2
+
+## If installed via Steam
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Automobilista 2
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** Choose 'AMS2AVX.exe' within the steamapps\common\Automobilista 2 library folder
 
 # GRID 2
 
