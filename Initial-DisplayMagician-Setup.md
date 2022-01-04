@@ -28,8 +28,22 @@ To create your game shortcuts, follow these instructions:
     * Choose the Display Profile you want to use with the Game Shortcut. Make sure it matches what the game expects :).
     * Click on the '2. Choose Audio' tab, to modify which speakers you use for sound, or which microphone you use to talk into.
     * Click on the '3. Choose what happens before' tab, to choose any other programs you want to start before you start the main Game or Application. You can choose if you want to shut them down afterwards too! Click on the 'Find Examples' button if you'd like to see some example helper software and their settings for popular games.
+      * Do not add any of the Steam, Uplay, GOG, Epic or Origin game launchers as a start program
+      * Do not add DisplayMagician.exe as a start program
+      * Do not add the Game you are trying to launch as a start program itself. This will thoroughly confuse DisplayMagician.
     * Click on the '4. Choose Game to start' tab, to choose the main game or application that the Game Shortcut will start and monitor.
-    * Choose the Game from the list shown (be sure to click it so it has a red border), or if it's not shown in ths list then select the specific game or application executable in the 'Launch a Game executable' section of the page. 
+    * If you want to run a Game from within the Steam, Uplay, GOG, Epic or Origin game launchers then choose the 'Launch a Game installed in Steam, Origin, Uplay, Epic or GOG' option. Choose which options you want to use:
+      * **Game Priority:** The process priority that you wish to launch the game as. Options are High, Above Normal, Normal (default), Below Normal, Idle. This will tell Windows to give the game more or less time for the game when multitasking. I recommend using Normal unless you are willing to accept all other applications running slower on your computer while running the game.
+      * **Max Wait:** How long DisplayMagician will wait for this application to start before it starts trying to monitor for it. You can increase this value if the game takes a while to load. Note: if DisplayMagician never detects your game starting, then you should try [monitoring a different executable](https://github.com/terrymacdonald/DisplayMagician/wiki/Main-Game-and-Application-Examples#monitoring-an-alternative-executable)
+      * **Pass Arguments to Game:** If you want to pass some arguments to the game then put them in here. Common arguments for a Steam game are "vr" for running the game in VR mode, or 'novr' for forcing the non-VR version of the game.
+      * **Game Monitor different executable:** This is used if DisplayMagician fails to detect the main game executable after it's started the game. This is likely the case if DisplayMagician thinks the game was closed immediately after starting it. If this happens, then you should try [monitoring a different executable](https://github.com/terrymacdonald/DisplayMagician/wiki/Main-Game-and-Application-Examples#monitoring-an-alternative-executable).
+    * Otherwise select the 'Launch a Game executable' option and fill it out as below:
+      * Executable to start: This is the executable you want the shortcut to run, and monitor until it is closed. Click on the 'Choose' button to select the executable.
+      * Max Wait:
+      * Pass Arguments to Game:
+      * Game Monitor different executable:
+      * Executable Priority: 
+    * Choose the Game from the list shown (be sure to click it so it has a red border), or if it's not shown in the list then select the specific game or application executable in the 'Launch a Game executable' section of the page. 
     * Click on the '5. Chose what happens afterwards' tab, and choose if you want to rollback any changes made by the Game Shortcut when it runs, or if you want to keep them rather than rolling them back.
     * If the 'auto-suggest name' option is enabled then you should have a Shortcut Name already entered in automatically. 
     * (Optional) You can create a keyboard shortcut (Hotkey) for this Game Shortcut. To do this, click on the 'Hotkey' button.
