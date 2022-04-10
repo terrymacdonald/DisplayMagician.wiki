@@ -11,10 +11,26 @@ But have no fear! This is exactly what the 'Monitor different executable' option
 * Right-click on that running process, and select 'Open file location'
 * Windows Explorer will open, highlighting the very file you need to add into the 'Monitor different executable' option.
 
+# Assetto Corsa
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Assetto Corsa
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
 
 # Assetto Corsa Competizione
 
-## If installed via Steam
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
 * **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
 * **Selected Game:** Assetto Corsa Competizione
 * **Pass arguments to Game:** Unselected
@@ -25,7 +41,10 @@ But have no fear! This is exactly what the 'Monitor different executable' option
 
 # Automobilista 2
 
-## If installed via Steam
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
 * **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
 * **Selected Game:** Automobilista 2
 * **Pass arguments to Game:** Unselected
@@ -34,9 +53,83 @@ But have no fear! This is exactly what the 'Monitor different executable' option
 * **Max wait (secs):** 20
 * **Monitor different executable:** Choose 'AMS2AVX.exe' within the steamapps\common\Automobilista 2 library folder
 
+# BeamNG.drive
+
+## Choose Display Profile
+* **Triple Display Layout** Triple Screen (3 x Individual Screens)
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** BeamNG.drive
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# Dirt Rally 2.0
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Dirt Rally 2.0
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# Euro Truck Simulator 2
+
+## Choose Display Profile
+* **Triple Display Layout** Triple Screen (3 x Individual Screens)
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Euro Truck Simulator 2
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# F1 2019
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** F1 2019
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# Forza Horizon 4
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Forza Horizon 4
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+
 # GRID 2
 
-## If installed via Steam
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
 * **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
 * **Selected Game:** Grid 2
 * **Pass arguments to Game:** Unselected
@@ -44,3 +137,143 @@ But have no fear! This is exactly what the 'Monitor different executable' option
 * **Game Priority:** Normal
 * **Max wait (secs):** 20
 * **Monitor different executable:** Choose 'grid2_avx.exe' within the "steamapps\common\grid 2" library folder
+
+# Horizon Chase Turbo
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Horizon Chase Turbo
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# Forza Horizon 4
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Forza Horizon 4
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# KartKraft
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** KartKraft
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# NASCAR Heat 5
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** NASCAR Heat 5
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# Project Cars 2
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Project Cars 2
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# RaceRoom Racing Experience
+
+## Choose Display Profile
+* **Triple Display Layout** Triple Screen (3 x Individual Screens)
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** RaceRoom Racing Experience
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# rFactor 2
+
+## Choose Display Profile
+* **Triple Display Layout** Triple Screen (3 x Individual Screens)
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** rFactor 2
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# Richard Burns Rally
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Richard Burns Rally
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# WRC 10 FIA World Rally Championship
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** WRC 10 FIA World Rally Championship
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
+
+# Wreckfest
+
+## Choose Display Profile
+* **Triple Display Layout** NVIDIA Surround / AMD Eyfinity
+
+## Choose Game to start
+* **Launch a Game installed in Steam, Origin, Uplay, Epic or GOG:** Selected
+* **Selected Game:** Wreckfest
+* **Pass arguments to Game:** Unselected
+* **Arguments:** None
+* **Game Priority:** Normal
+* **Max wait (secs):** 20
+* **Monitor different executable:** None
