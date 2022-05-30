@@ -5,7 +5,7 @@ If you're having some issues with DisplayMagician, have a look at the [Troublesh
 ### Create your Display Profiles
 DisplayMagician is able to record your display settings, and reuse them at a later date. All you need to do is to use 'NVIDIA Control Panel', 'AMD Radeon Adrenaline', or 'Windows Display Settings' to set up a display layout that you want to use at a later date, and then you save that display layout within DisplayMagician as a Display Profile. 
 
-**IMPORTANT - DisplayMagician is a display layout recorder/player. It can save and load display layouts, but it cannot edit them. You need to make display layout changes in 'NVIDIA Control Panel', 'AMD Radeon Adrenaline', or 'Windows Display Settings', and then you need to swap back to DisplayMagician to save them.**
+**IMPORTANT - DisplayMagician is a display layout recorder/player. It can save and load display layouts, but it cannot edit or alter them. You need to make display layout changes in 'NVIDIA Control Panel', 'AMD Radeon Adrenaline', or 'Windows Display Settings', and then you need to swap back to DisplayMagician to save them or apply them.**
 
 To create your display profiles, follow these instructions:
 * Run 'DisplayMagician', and click on the 'Display Profiles' button
