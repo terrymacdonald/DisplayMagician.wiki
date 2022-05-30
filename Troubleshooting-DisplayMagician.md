@@ -33,3 +33,8 @@ But have no fear! You can **easily ** override the automatic detection by manual
 Note: If DisplayMagician doesn't work with that game executable, try a different one. One of them will work, you just need to find the best one!
 
 
+## DisplayMagician doesn't apply my NVIDIA 3D Settings properly
+
+The NVIDIA Control Panel doesn't update the 3D Settings window when DisplayMagician makes changes. This means that if your Display Profile makes changes to the NVIDIA 3D Settings, then those updated values won't be shown in the NVIDIA 3D Control Panel until you exit and restart the NVIDIA 3D Control Panel. Once you have restarted the NVIDIA 3D Control Panel and go back to the 3D Settings window you should see the correct values.
+
+This isn't really an NVIDIA bug, but more that the NVIDIA Control Panel believes it should be the only thing changing the NVIDIA 3D settings (which is a fair enough assumption to have!). So just remember that sometimes you may need to restart the NVIDIA Control Panel to be able to see what NVIDIA values are really set.
