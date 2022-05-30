@@ -13,7 +13,7 @@ If you have any Game Shortcuts that used the Windows 10 Display Profiles then yo
 
 ## Arrgh! DisplayMagician doesn't wait for my game to load!
 
-This error is generally due to the way the game loads. DisplayMagician attempts to figure out what game processes have been loaded, but some games are pretty darn sneaky in how they load up. DisplayMagician's process monitoring sometimes gets confused, and monitors the incorrect process. An example of that is Assetto Corsa Competitionz
+This error is generally due to the way the game loads. DisplayMagician attempts to figure out what game processes have been loaded, but some games are pretty darn sneaky in how they load up. DisplayMagician's process monitoring sometimes gets confused, and monitors the incorrect process. An example of that is Assetto Corsa Competitione. 
 
 But have no fear! You can **easily ** override the automatic detection by manually choosing the exe to monitor. 
 
