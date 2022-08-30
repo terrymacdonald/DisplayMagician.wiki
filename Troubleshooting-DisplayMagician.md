@@ -38,3 +38,41 @@ Note: If DisplayMagician doesn't work with that game executable, try a different
 The NVIDIA Control Panel doesn't update the 3D Settings window when DisplayMagician makes changes. This means that if your Display Profile makes changes to the NVIDIA 3D Settings, then those updated values won't be shown in the NVIDIA 3D Control Panel until you exit and restart the NVIDIA 3D Control Panel. Once you have restarted the NVIDIA 3D Control Panel and go back to the 3D Settings window you should see the correct values.
 
 This isn't really an NVIDIA bug, but more that the NVIDIA Control Panel believes it should be the only thing changing the NVIDIA 3D settings (which is a fair enough assumption to have!). So just remember that sometimes you may need to restart the NVIDIA Control Panel to be able to see what NVIDIA values are really set.
+
+## I want one Shortcut to setup my system, and another one to tear it down
+
+Some people prefer to have a single 'setup my PC for racing' Game Shortcut that they can use for any racing game. They then do all their racing, and then when they are ready, then run another DisplayMagician Game Shortcut to set everything back to the way it was. 
+
+DisplayMagician wasn't really designed for doing this, but it can be done. 
+
+Firstly, you need to create a game shortcut that doesn't run a game, and that doesn't revert everything back once the game is finished - it's permanent. You need to create a new game shortcut, and set the '5. What happens after' options to leave things permanently set when finished. You also want to select 'No Game' for the monitoring option. You then go ahead and select the Display Profile you want to apply, and add any Start Programs you want to run. Save that as a shortcut. You will click on that shortcut when you want to set up your PC for racing.
+
+
+Next, create another game shortcut, also with no game monitored, and set to leave the settings permanent. The difference is that we want this game shortcut to shutdown all the start programs that you started in the first game shortcut. You can do this by running a taskkill command for each process that was started in the other game shortcut.
+
+
+In this way you would use one game shortcut to set things up, and the other game shortcut to tear things down.
+
+An example is probably in order. Let's say you start your 'Heusinkveld Smart Control' software in your first game shortcut. In your second game shortcut you want to stop that software. In order to stop the software we need to know what the process name is, so that we can stop it.
+
+How do you find the process name? The easiest way is to look at Windows Task Manager and look at the list of processes and find Heusinkveld Smart Control 
+ in that list. Right-click on the Windows Start Button, and select Task Manager from the menu shown. Click on the 'Details' tab so that you can see all the processes running in Windows. Windows uses process names that are the same name as the exe that runs, but minus the '.exe'. So to get the process name all you do is take the name from the Name column in the Details view in Task Manager, and you ignore the '.exe'.
+
+For example Heusinkveld Smart Control 1.4.1 has an executable name of 'SmartControl V1.4.1.exe'. The Process Name is therefore 'SmartControl V1.4.1'. This becomes important when we want to stop the process.
+
+As we want to stop Heusinkveld Smart Control 1.4.1, we can use that process name in the following taskkill command:
+
+```
+taskkill /FI "imagename eq SmartControl*"
+```
+
+
+Note the extra * in the command above. This is a wildcard character, meaning that it makes taskkill any processes whose process names start with SmartControl. This means that the above command will still keep working even if we upgrade to Heusinkveld Smart Control 1.4.2 - something we probably want to happen :).
+
+If you prefer PowerShell, then you can use the following Powershell command instead:
+
+```
+Stop-Process -Name "SmartControl*"
+```
+
+Hope that helps! Good luck.
