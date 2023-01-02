@@ -34,8 +34,6 @@ Note: If DisplayMagician doesn't work with that game executable, try a different
 
 ## DisplayMagician won't recognise my saved Display Profile
 
-### The issue
-
 You've previously saved a DisplayMagician Display Profile, and you've been using it fine, then one day, when DisplayMagician loads, it tells you that your display configuration hasn't been saved! (see the image below for an example)
 
 ![image](https://user-images.githubusercontent.com/5721772/210282309-67dbc26e-659d-47d9-9e2c-47febc24fb1d.png)
@@ -48,7 +46,7 @@ This issue can be caused by changing settings in NVIDIA Control Panel, AMD Radeo
 
 NOTE: You will still be able to use your new Display Profile, it just won't 'match' the Display Profile currently in use, so DisplayMagician  will always ask you to save your new profile when you are in the Display Profiles window.
 
-### What do I do?
+**What do I do?**
 
 In this case, the only solution to get rid of this annoying error is to recreate your Display Profile again. The easiest way to do this is to click on the 'old' Display Profile ('Triple Left Profile' in my example image) and apply it, then once it has been applied, save a new Display Profile with a new name. This new profile will then match correctly when DisplayMagician starts.
 
