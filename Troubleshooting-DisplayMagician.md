@@ -32,6 +32,27 @@ But have no fear! You can **easily ** override the automatic detection by manual
 
 Note: If DisplayMagician doesn't work with that game executable, try a different one. One of them will work, you just need to find the best one!
 
+## DisplayMagician won't recognise my saved Display Profile
+
+### The issue
+
+You've previously saved a DisplayMagician Display Profile, and you've been using it fine, then one day, when DisplayMagician loads, it tells you that your display configuration hasn't been saved! (see the image below for an example)
+
+![image](https://user-images.githubusercontent.com/5721772/210282309-67dbc26e-659d-47d9-9e2c-47febc24fb1d.png)
+
+**This is due to one or more display settings currently being used being different from the settings in the saved display profile.**
+
+In the image above, you can see that the display layout that DisplayMagician has shown looks very similar to 'Triple Left Profile', so it would seem like the Display Profiles should match. But they don't. This means that at least one setting is different between both the display profiles.
+
+This issue can be caused by changing settings in NVIDIA Control Panel, AMD Radeon Software Adrenaline or Windows Display Settings, or by running any other software that makes display settings changes. Upgrading your video card driver may also adjust settings, and therefore stop the DisplayMagician display profile from matching.
+
+NOTE: You will still be able to use your new Display Profile, it just won't 'match' the Display Profile currently in use, so DisplayMagician  will always ask you to save your new profile when you are in the Display Profiles window.
+
+### What do I do?
+
+In this case, the only solution to get rid of this annoying error is to recreate your Display Profile again. The easiest way to do this is to click on the 'old' Display Profile ('Triple Left Profile' in my example image) and apply it, then once it has been applied, save a new Display Profile with a new name. This new profile will then match correctly when DisplayMagician starts.
+
+You can then delete the old Display Profile, but please note if you choose to do so, then you will need to also update all your Game Shortcuts to use the new Display Profile as well so that they will still work.
 
 ## DisplayMagician doesn't apply my NVIDIA 3D Settings properly
 
